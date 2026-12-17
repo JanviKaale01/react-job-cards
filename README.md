@@ -2,6 +2,10 @@
 
 A responsive job cards UI built using **React.js**. This project displays job information in a clean card-based layout.
 
+## Preview
+
+![React Job Cards Preview](./public/job-cards.png)
+
 ## Features
 
 - Job cards with company names and job titles
