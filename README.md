@@ -4,7 +4,7 @@ A responsive job cards UI built using **React.js**. This project displays job in
 
 ## Preview
 
-![React Job Cards Preview](./public/job-cards.png)
+![React Job Cards Preview](./public/jobs-card.png)
 
 ## Features
 
